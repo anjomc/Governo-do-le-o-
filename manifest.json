@@ -1,0 +1,19 @@
+{
+  "name": "Governo do Leão — 5 Esferas & GTD",
+  "short_name": "Governo do Leão",
+  "description": "Sistema Operacional de Soberania, GTD, Incubadora de Hábitos e Rotina.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
